@@ -19,5 +19,5 @@ Matrix entry `[i][j]` describes movement from pile `i` to pile `j`. Durations ar
 
 ## Example solutions
 
-Example solutions are in folder solutions.
+Example solutions are in folder example-solutions.
 Times are cumulative working seconds, excluding overnight periods; `pile_start_times` follows `route` order. 
