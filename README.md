@@ -16,3 +16,8 @@ Benchmark instances and code for the paper "A Concrete Take on Turns: Modeling R
 | `pile_conflicts` | Pile pairs requiring `different_days` or `no_processing_overlap`. |
 
 Matrix entry `[i][j]` describes movement from pile `i` to pile `j`. Durations are in seconds; angles are in degrees. 
+
+## Example solutions
+
+Example solutions are in folder solutions.
+Times are cumulative working seconds, excluding overnight periods; `pile_start_times` follows `route` order. 

@@ -1,0 +1,16 @@
+{
+  "value": {
+    "project_completion_time": 92995,
+    "transition": 10263
+  },
+  "missing_pile_ids": [],
+  "rigs": [
+    {
+      "rig_id": 0,
+      "route": [10, 2, 5, 9, 8, 6, 3, 1, 0, 4, 7, 11],
+      "pile_start_times": [25200, 30015, 42969, 44804, 46702, 48600, 50404, 52212, 54110, 56008, 60244, 65395],
+      "assembly_start": 0,
+      "disassembly_start": 67795
+    }
+  ]
+}
