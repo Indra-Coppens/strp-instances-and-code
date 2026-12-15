@@ -21,3 +21,13 @@ Matrix entry `[i][j]` describes movement from pile `i` to pile `j`. Durations ar
 
 Example solutions are in folder example-solutions.
 Times are cumulative working seconds, excluding overnight periods; `pile_start_times` follows `route` order. 
+
+## Feasibility checker
+
+Requires Python 3, with no external packages. Checks complete solutions and reported totals, reporting the first failed constraint.
+
+```sh
+./check_feasibility.py instances/s01_p12_r1.json example-solutions/s01_p12_r1_sol.json
+```
+
+Exit codes: `0` feasible, `1` invalid solution, `2` invalid input or file error.
